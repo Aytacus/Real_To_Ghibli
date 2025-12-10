@@ -31,6 +31,18 @@ The core of the project is a CycleGAN architecture with the following characteri
 * **Discriminator:** A PatchGAN discriminator that classifies 70x70 overlapping image patches as real or fake.
 * **Loss Functions:** Uses a combination of Adversarial Loss (MSE), Cycle Consistency Loss (L1), and Identity Loss (L1) to stabilize training.
 
+## Examples
+
+| Real Image | Ghibli Style Image |
+| :---: | :---: |
+| ![Real Bear](figure/bear.jpg) | ![Ghibli Bear](figure/bear_ghibli.jpg) |
+| ![Real Bus](figure/bus.jpg) | ![Ghibli Bus](figure/bus_ghibli.jpg) |
+| ![Real Meeting](figure/meeting.jpg) | ![Ghibli Meeting](figure/meeting_ghibli.jpg) |
+| ![Real Plane](figure/plane.jpg) | ![Ghibli Plane](figure/plane_ghibli.jpg) |
+| ![Real Player](figure/player.jpg) | ![Ghibli Player](figure/player_ghibli.jpg) |
+
+> **Note:** The project is still under development. These photos are some images from the COCO 2017 dataset.
+
 ## Usage
 
 1.  **Training:** The `real2ghibli.ipynb` notebook contains the complete training pipeline. It loads the dataset, trains the model for a specified number of epochs, and saves the generator weights (`.pth` files).
